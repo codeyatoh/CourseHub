@@ -1,0 +1,25 @@
+name: coursehub
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^17.0.0
+  google_fonts: ^6.3.3
+  intl: ^0.20.2
+  lucide_icons: ^0.257.0
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
